@@ -237,9 +237,10 @@ violencia-domestica-colombia-sarima/
 
 ---
 
-## Autor
+## Autores
 
-**Julian Hernández**
+**Julian Hernández** 
+**Ana María Lopez** 
 
 Proyecto académico desarrollado para el seminario de Series de Tiempo.
 
